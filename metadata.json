@@ -1,0 +1,6 @@
+{
+  "name": "ZenZeta Technology",
+  "description": "ZenZeta Technology corporate website featuring About Us, ERP/CRM/HRM/AI/Cloud Products, Industry Services & Automation, and Contact Us.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
